@@ -1,0 +1,59 @@
+@import "tailwindcss";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  background-color: #ebebeb;
+}
+.icon {
+  display: flex;
+  justify-content: end;
+  margin: 24px;
+}
+.icon svg:hover {
+  fill: black;
+}
+.sidebar {
+  background: white;
+  width: 500px;
+  position: fixed;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  transition: all 0.3s linear;
+  transform: translate(-100%);
+}
+.show-sidebar {
+  transform: translate(0);
+}
+.header {
+  margin: 24px;
+}
+.header svg :hover {
+  fill: black;
+}
+ul {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  gap: 30px;
+}
+li:hover {
+  background-color: #f8a5a5;
+  padding-left: 10px;
+  height: 60px;
+  transition: all 0.5s ease-in;
+  width: 100%;
+}
+.items {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  gap: 30px;
+  padding-left: 30px;
+  font-size: 24px;
+  color: gray;
+}
